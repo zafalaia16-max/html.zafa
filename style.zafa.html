@@ -1,54 +1,200 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <title>Curriculum Vitae</title>
-    <link rel="stylesheet" type="text/css" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zafarius - Personal Website | CV, Portofolio & Game</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="container">
+        <!-- Navigation Bar -->
+        <nav>
+            <div class="nav-links">
+                <button class="nav-link active" onclick="showSection('cv')">📄 Digital CV</button>
+                <button class="nav-link" onclick="showSection('portfolio')">🖼️ Portofolio</button>
+                <button class="nav-link" onclick="showSection('game')">🎲 Game QuickMath</button>
+            </div>
+        </nav>
 
-<div class="container">
-    <h1 class="title">Curriculum Vitae</h1>
+        <!-- Digital CV Section -->
+        <section id="cv" class="section active">
+            <h1>📋 Digital CV Zafarius Laia</h1>
+            
+            <div class="profile-header">
+                <div class="profile-avatar">
+                    <!-- GANTI FOTO DISINI - HAPUS EMOJI DAN TAMBAHKAN TAG IMG -->
+                    <!-- Cara 1: Dengan tag img (rekomendasi) -->
+                    <img src="https://i.ibb.co.com/N6Lns9jf/Whats-App-Image-2026-03-09-at-13-46-26.jpg" alt="Foto Zafarius" class="profile-img" id="profilePhoto">
+                    
+                    <!-- Cara 2: Jika ingin menggunakan emoji sebagai backup, hapus yang atas dan gunakan ini -->
+                    <!-- 👤 -->
+                </div>
+                <div class="profile-name">
+                    <h2>Zafarius Laia</h2>
+                    <p class="profile-bio">Mahasiswa Web Design | Atlet Futsal & Voli</p>
+                </div>
+            </div>
 
-    <section class="card fade-in">
-        <h2>Data Pribadi</h2>
-        <p>
-            <strong>Nama</strong> : Zafarius laia <br/>
-            <strong>Tempat, Tanggal Lahir</strong> : SEI minas, 1 juli 2006<br/>
-            <strong>No. Telepon</strong> : 08834748958<br/>
-            <strong>Email</strong> : zafalaia16@gmail.com
-        </p>
-    </section>
+            <!-- Form Upload Foto (hanya untuk pengembangan) -->
+            <div class="upload-container" style="margin-bottom: 20px; text-align: center;">
+                <label for="photoUpload" class="upload-btn">📷 Ganti Foto Profil</label>
+                <input type="file" id="photoUpload" accept="image/*" style="display: none;">
+                <p class="upload-hint" style="font-size: 0.9rem; color: #666; margin-top: 5px;">Klik tombol di atas untuk upload foto Anda</p>
+            </div>
 
-    <section class="card slide-in">
-        <h2>Pendidikan</h2>
-        <ul class="list">
-            <li>SMA N 2 Minas Barat</li>
-            <li>Mahasiswa Politeknik LP3I Pekanbaru</li>
-        </ul>
-    </section>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3><span class="emoji-icon">📅</span> Tempat, Tgl Lahir</h3>
+                    <p>Minas, 01 Juli 2006</p>
+                </div>
+                <div class="info-card">
+                    <h3><span class="emoji-icon">📧</span> Email</h3>
+                    <p>zafalaia16@gmail.com</p>
+                </div>
+                <div class="info-card">
+                    <h3><span class="emoji-icon">📱</span> No. HP</h3>
+                    <p>0813-6339-7818</p>
+                </div>
+                <div class="info-card">
+                    <h3><span class="emoji-icon">⚽</span> Hobi</h3>
+                    <p>Futsal & Bola Voli</p>
+                </div>
+            </div>
 
-    <section class="card slide-in">
-        <h2>Pengalaman</h2>
-        <ol class="list">
-            <li>=============================</li>
-            <li>masih mahasiswa</li>
-        </ol>
-    </section>
+            <h2>🎓 Riwayat Pendidikan</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>SD Negeri 09 Minas Barat</h3>
+                    <p>2012 - 2018</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>SMP Negeri 8 Kandis</h3>
+                    <p>2018 - 2021</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>SMA Negeri 2 Minas Barat</h3>
+                    <p>2021 - 2024</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>D3 Web Design - MI25</h3>
+                    <p>2025 - Sekarang</p>
+                </div>
+            </div>
 
-    <section class="card fade-in">
-        <h2>Keahlian</h2>
-        <ul class="skills">
-            <li>Hajar Habis Habisan AI</li>
-            <li>mancing</li>
-        </ul>
-    </section>
+            <h2>💻 Technical Skills</h2>
+            <div class="skills-container">
+                <span class="skill-badge">HTML5</span>
+                <span class="skill-badge">CSS3</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">Responsive Design</span>
+                <span class="skill-badge">UI/UX Design</span>
+                <span class="skill-badge">Git & GitHub</span>
+                <span class="skill-badge">Web Design</span>
+                <span class="skill-badge">Problem Solving</span>
+            </div>
+        </section>
 
-    <section class="card zoom-in">
-        <h2>Hobi</h2>
-        <p>bermain futsal</p>
-    </section>
-</div>
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section">
+            <h1>🎨 Galeri Portofolio</h1>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <!-- GANTI DENGAN FOTO KEGIATAN FUTSAL -->
+                        <img src="futsal.jpg" alt="Turnamen Futsal" class="portfolio-img" onerror="this.src='data:image/svg+xml,...'">
+                        <div class="portfolio-img-fallback">⚽</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Turnamen Futsal Antar SMA</h3>
+                        <p>Menjadi kapten tim dan berhasil membawa tim meraih juara 2 dalam turnamen futsal tingkat kabupaten tahun 2023.</p>
+                    </div>
+                </div>
 
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <!-- GANTI DENGAN FOTO KEGIATAN VOLI -->
+                        <img src="voli.jpg" alt="Kejuaraan Voli" class="portfolio-img" onerror="this.src='data:image/svg+xml,...'">
+                        <div class="portfolio-img-fallback">🏐</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Kejuaraan Voli Antar Desa</h3>
+                        <p>Bersama tim voli, meraih juara 1 dalam turnamen voli antar desa se-Kecamatan Minas tahun 2024.</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <!-- GANTI DENGAN FOTO KEGIATAN OSIS -->
+                        <img src="osis.jpg" alt="OSIS" class="portfolio-img" onerror="this.src='data:image/svg+xml,...'">
+                        <div class="portfolio-img-fallback">🏆</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>OSIS SMA Negeri 2 Minas Barat</h3>
+                        <p>Menjabat sebagai Ketua Divisi Olahraga periode 2022-2023, menyelenggarakan 5 turnamen antar kelas.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <!-- GANTI DENGAN FOTO PROJECT WEBSITE -->
+                        <img src="project.jpg" alt="Project Website" class="portfolio-img" onerror="this.src='data:image/svg+xml,...'">
+                        <div class="portfolio-img-fallback">📱</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Project Website Pribadi</h3>
+                        <p>Membangun website portofolio interaktif dengan fitur CV digital, galeri, dan game menggunakan HTML, CSS, JavaScript.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Game QuickMath Section -->
+        <section id="game" class="section">
+            <h1>🎮 Game QuickMath</h1>
+            
+            <div class="game-wrapper">
+                <div class="game-header">
+                    <div class="game-badge" id="scoreDisplay">
+                        <i>🏆</i> Score: <span id="scoreValue">0</span>
+                    </div>
+                    <div class="game-badge" id="timerDisplay">
+                        <i>⏰</i> Waktu: <span id="timerValue">60</span> detik
+                    </div>
+                </div>
+
+                <div class="question-display" id="questionDisplay">
+                    5 + 3 = ?
+                </div>
+
+                <div class="game-input-group">
+                    <input type="number" id="answerInput" class="game-input" placeholder="Masukkan jawaban" autocomplete="off">
+                    <button class="game-btn" onclick="checkAnswer()">✓ Jawab</button>
+                    <button class="game-btn reset" onclick="resetGame()">↺ Reset Game</button>
+                </div>
+
+                <div class="game-message" id="messageDisplay">
+                    Selamat datang di Game QuickMath! Jawab pertanyaan dengan benar.
+                </div>
+
+                <div class="instructions">
+                    <h3><span>📋</span> Cara Bermain:</h3>
+                    <ul>
+                        <li>Jawab soal hitung cepat yang muncul</li>
+                        <li>Setiap jawaban benar: <strong>+10 poin</strong></li>
+                        <li>Setiap jawaban salah: <strong>-5 poin</strong></li>
+                        <li>Waktu bermain: <strong>60 detik</strong></li>
+                        <li>Tekan Enter untuk menjawab lebih cepat</li>
+                        <li>Klik Reset untuk memulai permainan baru</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Link to external JavaScript -->
+    <script src="script.js"></script>
 </body>
 </html>
